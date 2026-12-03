@@ -1,0 +1,9 @@
+# GitHub Copilot & Cursor & Cline Rules (`.clinerules`)
+
+1. **Structure Protection:** Never delete, move, or rename protected files/folders (`site/config.js`, `backend-supabase/`, `site/index.html`, `site/assets/`).
+2. **Link & Number Protection:** `docs/INVENTORY.md` is the source of truth. Never modify links, payment numbers, or contact info.
+3. **Additive Architecture:** All new features go into dedicated new files/folders without modifying existing file structures or core links.
+4. **Git Protocol:** Follow backup tags, pre-phase commits, phase-N commits, and verify inventory after each phase. No force push.
+5. **Security:** No secrets in code. Use `.env`.
+6. **Stop Rule:** Stop and ask if any operation threatens links, numbers, or file removal.
+7. **Verification:** Always run `node scripts/verify-inventory.js` after every phase.
