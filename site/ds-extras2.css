@@ -1,3 +1,324 @@
+/* Part 4: Admin, Verified Seller & Customer Dashboards Pharaonic Styling */
+.dashboard-view, .admin-panel, .seller-panel, .customer-panel, div[class*="dashboard"] {
+  background-color: #000000 !important;
+  color: #F5EBE0 !important;
+}
+
+.dashboard-card, .admin-card, .seller-card, div[class*="stat-card"] {
+  background: radial-gradient(circle at 50% 0%, #100f08 0%, #050505 85%) !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8), inset 0 0 12px rgba(212, 175, 55, 0.12) !important;
+  border-radius: 14px !important;
+}
+
+/* Verified Seller Pharaonic Badge (Eye of Horus / Golden Seal) */
+.verified-seller-badge, .seller-badge, [class*="verified-badge"] {
+  background: linear-gradient(135deg, rgba(0, 168, 150, 0.25) 0%, rgba(212, 175, 55, 0.2) 100%) !important;
+  border: 1px solid #00A896 !important;
+  color: #00A896 !important;
+  font-weight: 900 !important;
+  border-radius: 8px !important;
+  padding: 4px 12px !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-shadow: 0 0 8px rgba(0, 168, 150, 0.5);
+}
+
+/* Tables in Dashboards */
+table, .admin-table {
+  background-color: #050505 !important;
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+table th, .admin-table th {
+  background-color: #0d0e11 !important;
+  color: #FFD700 !important;
+  border-bottom: 2px solid #D4AF37 !important;
+  font-weight: 900 !important;
+}
+
+table td, .admin-table td {
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15) !important;
+  color: #F5EBE0 !important;
+}
+
+/* Part 3: Support Tickets, Chat & Manual Payment Pharaonic Styling */
+.ticket-container, .chat-box, div[class*="ticket"], div[class*="chat"] {
+  background-color: #050505 !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  border-radius: 14px !important;
+  color: #F5EBE0 !important;
+}
+
+.chat-message, .message-item, div[class*="message"] {
+  background-color: #0d0e11 !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+  color: #F5EBE0 !important;
+  border-radius: 10px !important;
+}
+
+/* Manual Payment Details Styling (Vodafone Cash, InstaPay, Binance) */
+.manual-payment-box, .payment-details {
+  background: rgba(212, 175, 55, 0.08) !important;
+  border: 1px dashed rgba(212, 175, 55, 0.6) !important;
+  border-radius: 12px;
+  padding: 14px;
+  color: #FFD700 !important;
+  font-weight: 700;
+}
+
+/* Part 2: Marketplace & Product Cards Pharaonic Styling */
+.product-card, .market-card, div[class*="product"], div[class*="item"] {
+  background: radial-gradient(circle at 50% 0%, #100f08 0%, #050505 85%) !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8), inset 0 0 10px rgba(212, 175, 55, 0.1) !important;
+  border-radius: 14px !important;
+  transition: all 0.3s ease !important;
+}
+
+.product-card:hover, .market-card:hover {
+  border-color: #FFD700 !important;
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35), inset 0 0 15px rgba(212, 175, 55, 0.2) !important;
+  transform: translateY(-4px);
+}
+
+.product-price, [class*="price"] {
+  color: #FFD700 !important;
+  font-weight: 900 !important;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.4);
+}
+
+/* --- PHARAONIC THEME: COMPREHENSIVE UI/UX OVERHAUL --- */
+:root {
+  --ds-black: #000000;
+  --ds-obsidian: #050505;
+  --ds-gold: #D4AF37;
+  --ds-gold-bright: #FFD700;
+  --ds-gold-dark: #AA822A;
+  --ds-turquoise: #00A896;
+}
+
+body, html {
+  background-color: var(--ds-black) !important;
+  color: #F5EBE0 !important;
+}
+
+/* Part 1: Navigation & Header Overhaul */
+header, nav, .navbar {
+  background-color: var(--ds-obsidian) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9) !important;
+}
+
+header a, nav a, .nav-link {
+  color: #F5EBE0 !important;
+  transition: color 0.2s ease;
+}
+header a:hover, nav a:hover {
+  color: var(--ds-gold-bright) !important;
+}
+
+/* --- PART 4: ADMIN, VERIFIED SELLER & CUSTOMER DASHBOARDS PHARAONIC REDESIGN --- */
+.dashboard-container, .admin-dashboard, .seller-dashboard, .customer-dashboard, div[class*="dashboard"] {
+  background-color: #000000 !important;
+  color: #F5EBE0 !important;
+}
+
+/* Dashboard Statistics & Metrics Cards */
+.stat-card, .dashboard-card, div[class*="metric"], div[class*="stats"] {
+  background: radial-gradient(circle at 50% 0%, #121008 0%, #050505 85%) !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8), inset 0 0 12px rgba(212, 175, 55, 0.12) !important;
+  border-radius: 14px !important;
+}
+
+/* Verified Seller Pharaonic Verification Badge (Eye of Horus / Golden Seal style) */
+.verified-seller-badge, .seller-verified-badge, [class*="verified-badge"] {
+  background: linear-gradient(135deg, rgba(0, 168, 150, 0.25) 0%, rgba(212, 175, 55, 0.2) 100%) !important;
+  border: 1px solid #00A896 !important;
+  color: #00A896 !important;
+  font-weight: 900 !important;
+  border-radius: 8px !important;
+  padding: 4px 12px !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-shadow: 0 0 8px rgba(0, 168, 150, 0.5);
+}
+
+/* Admin Throne Tables & Lists */
+.admin-table, table {
+  background-color: #050505 !important;
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+.admin-table th, table th {
+  background-color: #0d0e11 !important;
+  color: #FFD700 !important;
+  border-bottom: 2px solid #D4AF37 !important;
+  font-weight: 900 !important;
+}
+
+.admin-table td, table td {
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15) !important;
+  color: #F5EBE0 !important;
+}
+
+/* --- PART 3: SUPPORT TICKETS, CHAT & MANUAL PAYMENT PHARAONIC REDESIGN --- */
+.ticket-view, .chat-container, div[class*="ticket"], div[class*="chat"] {
+  background-color: #050505 !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  border-radius: 14px !important;
+  color: #F5EBE0 !important;
+}
+
+.ticket-header, .chat-header {
+  background: linear-gradient(135deg, #0d0e11 0%, #050505 100%) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3) !important;
+  color: #FFD700 !important;
+}
+
+/* Chat bubble styling for manual payment instructions and user chat */
+.chat-message, .message-bubble, div[class*="message"] {
+  background-color: #0d0e11 !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+  color: #F5EBE0 !important;
+  border-radius: 10px !important;
+}
+
+/* Manual payment method badges (Vodafone Cash, InstaPay, Binance) */
+.manual-pay-info, .payment-instruction {
+  background: rgba(212, 175, 55, 0.08) !important;
+  border: 1px dashed rgba(212, 175, 55, 0.5) !important;
+  border-radius: 12px;
+  padding: 12px;
+  color: #FFD700 !important;
+  font-weight: 700;
+}
+
+/* --- PART 2: MARKETPLACE & PRODUCT CARDS PHARAONIC REDESIGN --- */
+.market-grid, .products-grid, div[class*="grid"] {
+  gap: 1.5rem !important;
+}
+
+.market-card, .product-card, div[class*="product"], div[class*="item-card"] {
+  background: radial-gradient(circle at 50% 0%, #121008 0%, #050505 85%) !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8), inset 0 0 10px rgba(212, 175, 55, 0.1) !important;
+  border-radius: 14px !important;
+  transition: all 0.3s ease !important;
+}
+
+.market-card:hover, .product-card:hover {
+  border-color: #FFD700 !important;
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35), inset 0 0 15px rgba(212, 175, 55, 0.2) !important;
+  transform: translateY(-4px);
+}
+
+/* Product price & action buttons in marketplace */
+.market-card .price, .product-card .price, [class*="price"] {
+  color: #FFD700 !important;
+  font-weight: 900 !important;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.4);
+}
+
+.market-card button, .product-card button, .market-card .btn {
+  background: linear-gradient(135deg, #D4AF37 0%, #AA822A 100%) !important;
+  color: #000000 !important;
+  font-weight: 900 !important;
+  border-radius: 8px !important;
+}
+
+/* --- ADVANCED PHARAONIC UI/UX POLISH & DASHBOARD ENHANCEMENTS --- */
+/* Royal Pharaonic Gold Accents for Badges and Status Indicators */
+.dsx-badge-pharaonic-gold {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.25), rgba(170, 130, 42, 0.2));
+  border: 1px solid #D4AF37;
+  color: #FFD700;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 12px;
+  text-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+.dsx-badge-pharaonic-turquoise {
+  background: rgba(0, 168, 150, 0.2);
+  border: 1px solid #00A896;
+  color: #00A896;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+/* Admin Throne Dashboard Cards */
+.admin-stats-card, .seller-stats-card, .customer-stats-card {
+  background: linear-gradient(135deg, #07080a 0%, #030405 100%) !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.15) !important;
+  border-radius: 14px !important;
+  padding: 18px !important;
+}
+
+/* Scrollbars in Pure Dark Pharaonic Style */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #AA822A;
+  border-radius: 4px;
+  border: 1px solid #D4AF37;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* --- PURE DARK PHARAONIC THEME REDESIGN ENHANCEMENTS --- */
+:root {
+  --pharaonic-obsidian: #000000;
+  --pharaonic-surface: #050505;
+  --pharaonic-card: #0d0e11;
+  --pharaonic-gold: #D4AF37;
+  --pharaonic-gold-bright: #FFD700;
+  --pharaonic-gold-antique: #AA822A;
+  --pharaonic-turquoise: #00A896;
+  --pharaonic-border: rgba(212, 175, 55, 0.35);
+  --pharaonic-border-glow: 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+body, html {
+  background-color: #000000 !important;
+  color: #F5EBE0 !important;
+}
+
+.card, div[class*="card"], section, header, footer, aside, nav, .modal {
+  background-color: #050505 !important;
+  border-color: rgba(212, 175, 55, 0.3) !important;
+}
+
+h1, h2, h3, h4, h5, h6, .text-gold {
+  color: var(--pharaonic-gold-bright) !important;
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+button, .btn, [role="button"] {
+  background: linear-gradient(135deg, #D4AF37 0%, #AA822A 100%) !important;
+  color: #000000 !important;
+  font-weight: 900 !important;
+  border: 1px solid #FFD700 !important;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4) !important;
+}
+
 /* DOLLAR STORE — extras2: metrics board, marquee, Atari intro, explainer, ripple, sound toggle */
 :root{--dsx2-gold:#f5c542;--dsx2-green:#19c37d;--dsx2-bg:#0b1012;--dsx2-line:rgba(255,255,255,.12);
   --dsx2-pixel:"Press Start 2P","Unixel","Tajawal",monospace}
