@@ -1,3 +1,147 @@
+/* --- PHARAONIC EMPEROR OVERHAUL: ENHANCED STYLING & COMPONENTS --- */
+:root {
+  --ph-black: #000000;
+  --ph-obsidian: #030405;
+  --ph-card-bg: #0a0b0e;
+  --ph-gold: #D4AF37;
+  --ph-gold-bright: #FFD700;
+  --ph-gold-dark: #AA822A;
+  --ph-turquoise: #00A896;
+  --ph-border: rgba(212, 175, 55, 0.4);
+  --ph-glow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+/* Global Pharaonic Dark Atmosphere */
+body, html, #root {
+  background-color: var(--ph-black) !important;
+  color: #F5EBE0 !important;
+  font-family: 'Tajawal', 'Manrope', sans-serif !important;
+}
+
+/* 1. Full UI/UX Pharaonic Theming across Header, Nav, Cards, Modals */
+header, nav, footer, .modal, [role="dialog"], .card, div[class*="card"] {
+  background-color: var(--ph-obsidian) !important;
+  border-color: var(--ph-border) !important;
+}
+
+/* Pharaonic Gold Borders & Hieroglyphic Accent */
+.market-card, .product-card, div[class*="product"], div[class*="item"], .dashboard-card {
+  background: radial-gradient(circle at 50% 0%, #121008 0%, var(--ph-card-bg) 85%) !important;
+  border: 1px solid var(--ph-border) !important;
+  box-shadow: var(--ph-glow) !important;
+  border-radius: 14px !important;
+  position: relative;
+  transition: all 0.3s ease !important;
+}
+
+.market-card:hover, .product-card:hover {
+  border-color: var(--ph-gold-bright) !important;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.4) !important;
+  transform: translateY(-4px);
+}
+
+.market-card::before, .product-card::before {
+  content: "𓋹";
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 14px;
+  color: var(--ph-gold);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+/* Typography & Gold Headings */
+h1, h2, h3, h4, h5, h6, .text-gold, [class*="title"] {
+  color: var(--ph-gold-bright) !important;
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
+  font-family: 'Tajawal', Georgia, serif !important;
+}
+
+/* 2. Seller Image Preview Button / Modal Enhancement */
+.seller-image-preview-btn, .image-gallery-btn, button[class*="image"] {
+  background: linear-gradient(135deg, var(--ph-turquoise) 0%, #007A6D 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid #00FFEA !important;
+  font-weight: 800 !important;
+  border-radius: 8px !important;
+  padding: 6px 12px !important;
+  box-shadow: 0 0 12px rgba(0, 168, 150, 0.4) !important;
+}
+.seller-image-preview-btn:hover {
+  background: linear-gradient(135deg, #00FFEA 0%, var(--ph-turquoise) 100%) !important;
+  color: #000000 !important;
+}
+
+/* 3. Organized Game Categories Grid */
+.game-categories-grid, .categories-section, div[class*="categories"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.game-category-chip, .category-card {
+  background: linear-gradient(135deg, #0d0e12 0%, #050505 100%) !important;
+  border: 1px solid var(--ph-border) !important;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  color: var(--ph-gold) !important;
+  font-weight: 800;
+  transition: all 0.2s;
+}
+.game-category-chip:hover {
+  border-color: var(--ph-gold-bright) !important;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+  transform: scale(1.03);
+}
+
+/* 4. Support Tickets & Manual Payment Chat Streamlining */
+.ticket-panel, .chat-panel, div[class*="ticket"], div[class*="chat"] {
+  background-color: var(--ph-obsidian) !important;
+  border: 1px solid var(--ph-border) !important;
+  border-radius: 14px !important;
+}
+
+.manual-payment-banner, .payment-instruction-box {
+  background: rgba(212, 175, 55, 0.08) !important;
+  border: 1px dashed var(--ph-gold) !important;
+  border-radius: 12px;
+  padding: 16px;
+  color: var(--ph-gold-bright) !important;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+/* 5. Dashboards & Tables Styling (Admin, Verified Seller, Customer) */
+table, .admin-table, .seller-table {
+  background-color: var(--ph-obsidian) !important;
+  border: 1px solid var(--ph-border) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+th, .admin-table th {
+  background-color: var(--ph-card-bg) !important;
+  color: var(--ph-gold-bright) !important;
+  border-bottom: 2px solid var(--ph-gold) !important;
+  font-weight: 900 !important;
+}
+
+td, .admin-table td {
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+  color: #F5EBE0 !important;
+}
+
+.verified-badge {
+  background: rgba(0, 168, 150, 0.2) !important;
+  border: 1px solid var(--ph-turquoise) !important;
+  color: var(--ph-turquoise) !important;
+  font-weight: 900 !important;
+  border-radius: 6px;
+  padding: 3px 10px;
+}
+
 /* Part 4: Admin, Verified Seller & Customer Dashboards Pharaonic Styling */
 .dashboard-view, .admin-panel, .seller-panel, .customer-panel, div[class*="dashboard"] {
   background-color: #000000 !important;

@@ -1,3 +1,18 @@
+/* --- PHARAONIC IMAGE VIEWER & CATEGORIES ENHANCER --- */
+(function(){
+  'use strict';
+  window.addEventListener('DOMContentLoaded', function(){
+    // Ensure all images in cards or listings have clean pharaonic framing
+    document.querySelectorAll('img').forEach(function(img){
+      if(!img.classList.contains('ph-img-styled')){
+        img.classList.add('ph-img-styled');
+        img.style.borderRadius = '8px';
+        img.style.border = '1px solid rgba(212, 175, 55, 0.3)';
+      }
+    });
+  });
+})();
+
 /* DOLLAR STORE — extras2 overlay (no dependencies, no build step).
    Real-data metrics board + marquee, Atari intro, in-page explainer, ripple + synth sound, Arabic touches.
    Optional config (config.js):  window.DS_CONFIG.salatSoundSrc = 'assets/salat-on-mohammed.mp3'  (a file you have rights to) */
