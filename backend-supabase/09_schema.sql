@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS public.tickets (id SERIAL PRIMARY KEY);
+-- extra
