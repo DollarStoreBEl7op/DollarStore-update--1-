@@ -1,3 +1,23 @@
+/* ==========================================================================
+   DOLLAR STORE — SUPREME PHARAONIC EMPEROR OVERHAUL (v2 JS Engine)
+   Dynamically hooks into Supabase tables, categories, manual payment chat,
+   and visual stone/LED effects without breaking backend logic.
+   ========================================================================== */
+(function(){
+  'use strict';
+  window.addEventListener('DOMContentLoaded', function(){
+    console.log('[DOLLAR STORE] Supreme Pharaonic Emperor UI Engine Active');
+    
+    // Enhance buttons with LED gold/turquoise hover glow
+    document.querySelectorAll('button, .btn, [role="button"]').forEach(function(btn){
+      if(!btn.classList.contains('ph-led-btn')){
+        btn.classList.add('ph-led-btn');
+        btn.style.transition = 'all 0.25s ease';
+      }
+    });
+  });
+})();
+
 /* --- PHARAONIC IMAGE VIEWER & CATEGORIES ENHANCER --- */
 (function(){
   'use strict';
