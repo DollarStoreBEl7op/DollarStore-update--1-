@@ -1,15 +1,62 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>DOLLAR STORE — Redirecting...</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>DOLLAR STORE — Pharaonic Portal</title>
+
+  <meta name="description" content="Welcome to DOLLAR STORE — Your First Pharaonic Store">
+
+  <!-- Redirect to the actual website -->
+  <meta http-equiv="refresh" content="0;url=./site/">
+
   <script>
-    // Redirect GitHub Pages root to the /site/ directory where the app is built
     window.location.replace("./site/");
   </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #080604;
+      color: #D4AF37;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .loading {
+      padding: 30px;
+    }
+
+    h2 {
+      letter-spacing: 2px;
+    }
+
+    a {
+      color: #FFD700;
+      text-decoration: none;
+    }
+  </style>
 </head>
-<body style="background:#000;color:#D4AF37;font-family:sans-serif;text-align:center;padding-top:100px;">
-  <h2>DOLLAR STORE — Loading Pharaonic Portal...</h2>
-  <p><a href="./site/" style="color:#FFD700;">Click here if not redirected automatically</a></p>
+
+<body>
+  <div class="loading">
+    <h2>DOLLAR STORE</h2>
+    <p>Loading Pharaonic Portal...</p>
+    <p>
+      If you are not redirected automatically,
+      <a href="./site/">Click here</a>
+    </p>
+  </div>
 </body>
 </html>
+
